@@ -1,0 +1,13 @@
+# Локальные секреты и базы данных
+.env
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+data/
+
+# Python кэш
+__pycache__/
+*.py[cod]
+.venv/
+venv/
